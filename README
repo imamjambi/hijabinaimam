@@ -53,7 +53,7 @@ Tidak diperlukan instalasi.
 ### Cara Menjalankan:
 Cukup kunjungi link deployment:
 
-LINK DEPLOYMENT: *isi dengan link GitHub Pages kamu*
+LINK DEPLOYMENT: *https://imamjambi.github.io/hijabinaimam/*
 
 ### Cara Run Lokal:
 - Buka folder project
@@ -69,23 +69,20 @@ Password: 11111111
 Dapat membuat akun melalui halaman Register.
 
 ## 8. Link Deployment / Dokumentasi
-- Link Deployment: *(isi sendiri)*
-- Link SRS Kelompok 9: PDF (file yang dilampirkan)
-- Link PPT / Video Demo: opsional
+- Link Deployment: (https://imamjambi.github.io/hijabinaimam/)
+- Link SRS Kelompok 9: PDF (https://drive.google.com/file/d/1kP5-Jt_gUY6g3DnOP7U0dbFXbj_YwAi0/view?usp=sharing)
+- Link PPT: (https://docs.google.com/presentation/d/1Sc_kalSj7-Seqg9X_AhXgMcYN6rXjLE9/edit?usp=sharing&ouid=105589063733445353393&rtpof=true&sd=true)
+- Link Video Demo: (https://drive.google.com/file/d/1YlObwr5C5t5T9vpcyVnAtMOV07lC5D06/view?usp=sharing)
 
-## 9. Screenshot Halaman (Opsional)
-- Halaman katalog produk  
-- Halaman detail produk  
-- Halaman keranjang  
-- Halaman admin (CRUD produk & manajemen pesanan)
 
-## 10. Catatan Tambahan
+## 9. Catatan Tambahan
 - Keranjang tersimpan pada Local Storage browser.
 - Pembayaran dilakukan via WhatsApp sesuai SRS.
 - Stok berkurang otomatis setelah checkout.
 - Login menggunakan Firebase Authentication.
 - Tidak tersedia aplikasi mobile, hanya versi web.
 
-## 11. Keterangan Tugas
+## 10. Keterangan Tugas
 Proyek ini dibuat untuk memenuhi tugas Final Project mata kuliah Rekayasa Perangkat Lunak (RPL).
+Dosen Pengampu: Dila Nurlaila, M.Kom.
 
